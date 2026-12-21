@@ -8,12 +8,12 @@ window.SDIIQ = {
   LNG: 106.882462,
   RADIUS: 150,
   GURU: [
-    'Ustadz Fadri Abu Uwais',
+    'Fadri Abu Uwais',
     'Ustadz Sahban Maliki',
     'Ustadz Muhammad Fakhri Fadlurrahman',
     'Ustadz Muhammad Arfi',
     'Ustadz Rahmad Sitepu',
-    'Ustadz Lutfi',
+    'Pak Lutfi',
     'Ustadzah Shofi'
   ],
   SPMB_TUTUP: '2027-02-28',
